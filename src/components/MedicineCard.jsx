@@ -7,7 +7,7 @@ export default function MedicineCard({ medicine, qty = 0, onAdd, onRemove }) {
       <div className="medicine-info">
         <h4>{medicine.name}</h4>
         <p>{medicine.description}</p>
-        <div className="medicine-price">₹{medicine.price}</div>
+        <div className="medicine-price">PKR {medicine.price.toLocaleString()}</div>
       </div>
       {qty > 0 ? (
         <div className="qty-control">

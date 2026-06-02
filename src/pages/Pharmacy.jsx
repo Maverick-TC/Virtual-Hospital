@@ -76,12 +76,12 @@ export default function Pharmacy() {
               <span>
                 {i.name} × {i.qty}
               </span>
-              <span>₹{i.price * i.qty}</span>
+              <span>PKR {(i.price * i.qty).toLocaleString()}</span>
             </div>
           ))}
           <div className="cart-total">
             <span>Total</span>
-            <span>₹{total}</span>
+            <span>PKR {total.toLocaleString()}</span>
           </div>
           <button className="btn btn-primary btn-block" style={{ marginTop: 12 }} onClick={checkout}>
             Checkout

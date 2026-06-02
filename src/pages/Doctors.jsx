@@ -110,7 +110,7 @@ export default function Doctors() {
               </div>
               <div className="summary-row">
                 <span className="label">Consultation Fee</span>
-                <span className="value">₹{selected.fee}</span>
+                <span className="value">PKR {selected.fee.toLocaleString()}</span>
               </div>
             </div>
 

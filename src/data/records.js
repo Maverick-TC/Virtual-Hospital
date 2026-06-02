@@ -1,12 +1,12 @@
 export const patient = {
-  name: 'Priya Sharma',
+  name: 'Uzair Ahmed',
   age: 28,
   bloodGroup: 'B+',
   allergies: 'None reported',
-  email: 'priya.sharma@email.com',
-  phone: '+91 98765 43210',
-  location: 'Mumbai, Maharashtra',
-  insurance: 'StarHealth Optima · Policy #SH-2291004',
+  email: 'uzair.ahmed@email.com',
+  phone: '+92 300 1234567',
+  location: 'Karachi, Sindh',
+  insurance: 'Jubilee Health Plus · Policy #JH-2291004',
 }
 
 export const prescriptions = [

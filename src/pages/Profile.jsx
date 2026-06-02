@@ -32,7 +32,7 @@ export default function Profile() {
       <PageTitle title="Profile" back={false} />
 
       <div className="profile-card">
-        <div className="profile-avatar">PS</div>
+        <div className="profile-avatar">UA</div>
         <h2>{patient.name}</h2>
         <p className="role">Member since 2022 · VH-100428</p>
       </div>

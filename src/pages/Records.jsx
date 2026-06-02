@@ -31,7 +31,7 @@ export default function Records() {
 
       <div className="patient-card">
         <div className="patient-head">
-          <div className="patient-avatar">PS</div>
+          <div className="patient-avatar">UA</div>
           <div>
             <h2>{patient.name}</h2>
             <p>Patient ID · VH-100428</p>

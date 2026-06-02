@@ -12,7 +12,7 @@ export default function PackageCard({ pkg, onBook }) {
         </div>
         <div>
           <h3>{pkg.name}</h3>
-          <div className="package-price">₹{pkg.price}</div>
+          <div className="package-price">PKR {pkg.price.toLocaleString()}</div>
         </div>
       </div>
 

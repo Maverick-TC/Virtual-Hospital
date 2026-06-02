@@ -35,7 +35,7 @@ export default function Home() {
       <section className="hero">
         <div>
           <h1 className="greeting">
-            Hello, <span className="accent">Priya</span> 👋
+            Hello, <span className="accent">Uzair</span> 👋
           </h1>
           <p className="subtitle">Quality care, wherever you are. We're here for you.</p>
         </div>

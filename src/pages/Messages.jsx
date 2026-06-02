@@ -5,7 +5,7 @@ import { doctors } from '../data/doctors.js'
 
 const initialChats = {
   'arjun-mehta': [
-    { from: 'them', text: 'Hello Priya, how are you feeling after our last consultation?', time: '09:30 AM' },
+    { from: 'them', text: 'Hello Uzair, how are you feeling after our last consultation?', time: '09:30 AM' },
     { from: 'me', text: "Hi Doctor, much better. The chest tightness has reduced.", time: '09:32 AM' },
     { from: 'them', text: 'That\'s great to hear. Keep taking the medication as prescribed.', time: '09:33 AM' },
   ],

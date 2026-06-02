@@ -29,7 +29,7 @@ export default function DoctorCard({ doctor, onViewProfile, onBook }) {
       </div>
 
       <div className="fee">
-        Consultation Fee: <strong>₹{doctor.fee}</strong>
+        Consultation Fee: <strong>PKR {doctor.fee.toLocaleString()}</strong>
       </div>
 
       <div className="doctor-actions">
