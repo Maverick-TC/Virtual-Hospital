@@ -8,7 +8,7 @@ export default function Header({ notifications = 3 }) {
         <div className="brand-logo">
           <Plus size={22} strokeWidth={3} />
         </div>
-        <span className="brand-name">Virtual Hospital</span>
+        <span className="brand-name">Medisphere</span>
       </Link>
       <button className="bell-btn" aria-label="Notifications">
         <Bell size={20} />
